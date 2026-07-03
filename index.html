@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Legal | Experienced Law Firm</title>
+    <meta name="description" content="Providing professional legal advice, court representation, and personalized consultation.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/1234567890" class="floating-btn whatsapp" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+1234567890" class="floating-btn call" aria-label="Call Now"><i class="fas fa-phone-alt"></i></a>
+    <button class="floating-btn back-to-top" id="backToTop" aria-label="Back to Top"><i class="fas fa-chevron-up"></i></button>
+
+    <!-- Navigation -->
+    <header id="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-balance-scale"></i> Premium<span>Legal</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#practice-areas">Practice Areas</a>
+                <a href="#why-us">Why Choose Us</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="dark-mode-toggle" id="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                <a href="#contact" class="btn btn-primary nav-btn">Book Consultation</a>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <h1>Experienced Legal Solutions You Can Trust</h1>
+            <p>Providing professional legal advice, court representation, corporate legal services, and personalized consultation with integrity and dedication.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Book Consultation</a>
+                <a href="tel:+1234567890" class="btn btn-outline">Call Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container about-grid">
+            <div class="about-image reveal">
+                <img src="https://images.unsplash.com/photo-1505664177922-9818f2b480c5?auto=format&fit=crop&q=80&w=800" alt="Lawyer in office" loading="lazy">
+                <div class="experience-badge">
+                    <span class="years">15+</span>
+                    <span class="text">Years of<br>Experience</span>
+                </div>
+            </div>
+            <div class="about-text reveal delay-1">
+                <h4 class="section-subtitle">About Our Firm</h4>
+                <h2 class="section-title">Committed to Excellence & Justice</h2>
+                <p>We are a premium law firm dedicated to providing exceptional legal services. Our mission is to guide our clients through complex legal landscapes with clarity, dedication, and an unwavering commitment to justice.</p>
+                <ul class="core-values">
+                    <li><i class="fas fa-check-circle"></i> Integrity & Transparency</li>
+                    <li><i class="fas fa-check-circle"></i> Client-Centric Approach</li>
+                    <li><i class="fas fa-check-circle"></i> Aggressive Representation</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Areas -->
+    <section id="practice-areas" class="section bg-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <h4 class="section-subtitle">Our Expertise</h4>
+                <h2 class="section-title">Practice Areas</h2>
+            </div>
+            <div class="grid cards-grid">
+                <!-- Cards -->
+                <div class="card reveal"><i class="fas fa-gavel"></i><h3>Criminal Law</h3><p>Defending your rights with aggressive and strategic representation.</p></div>
+                <div class="card reveal"><i class="fas fa-users"></i><h3>Civil Law</h3><p>Resolving disputes efficiently with comprehensive civil litigation.</p></div>
+                <div class="card reveal"><i class="fas fa-home"></i><h3>Family Law</h3><p>Compassionate legal support for sensitive family matters.</p></div>
+                <div class="card reveal"><i class="fas fa-heart-broken"></i><h3>Divorce Cases</h3><p>Guiding you through separation with dignity and fair settlements.</p></div>
+                <div class="card reveal"><i class="fas fa-building"></i><h3>Property Disputes</h3><p>Protecting your real estate investments and property rights.</p></div>
+                <div class="card reveal"><i class="fas fa-briefcase"></i><h3>Corporate Law</h3><p>Strategic legal counsel for businesses of all sizes.</p></div>
+                <div class="card reveal"><i class="fas fa-file-invoice-dollar"></i><h3>Tax Law</h3><p>Navigating complex tax regulations and compliance issues.</p></div>
+                <div class="card reveal"><i class="fas fa-shield-alt"></i><h3>Consumer Protection</h3><p>Fighting for consumer rights against unfair business practices.</p></div>
+                <div class="card reveal"><i class="fas fa-hard-hat"></i><h3>Labour Law</h3><p>Ensuring fair treatment and regulatory compliance in the workplace.</p></div>
+                <div class="card reveal"><i class="fas fa-university"></i><h3>Banking Law</h3><p>Expert advice on financial regulations and banking disputes.</p></div>
+                <div class="card reveal"><i class="fas fa-file-signature"></i><h3>Documentation</h3><p>Drafting and reviewing airtight legal contracts and documents.</p></div>
+                <div class="card reveal"><i class="fas fa-comments"></i><h3>Legal Consultation</h3><p>Personalized advice to help you make informed legal decisions.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h4 class="section-subtitle">Our Advantages</h4>
+                <h2 class="section-title">Why Choose Us</h2>
+            </div>
+            <div class="grid features-grid">
+                <div class="feature-item reveal"><i class="fas fa-user-tie"></i><h4>Experienced Lawyers</h4></div>
+                <div class="feature-item reveal delay-1"><i class="fas fa-user-secret"></i><h4>Confidential Consultation</h4></div>
+                <div class="feature-item reveal delay-2"><i class="fas fa-balance-scale-right"></i><h4>Honest Advice</h4></div>
+                <div class="feature-item reveal"><i class="fas fa-hand-holding-usd"></i><h4>Transparent Fees</h4></div>
+                <div class="feature-item reveal delay-1"><i class="fas fa-landmark"></i><h4>Strong Representation</h4></div>
+                <div class="feature-item reveal delay-2"><i class="fas fa-bolt"></i><h4>Quick Response</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section id="stats" class="section stats-section">
+        <div class="stats-overlay"></div>
+        <div class="container grid stats-grid">
+            <div class="stat-item reveal">
+                <span class="counter" data-target="1500">0</span><span>+</span>
+                <p>Cases Won</p>
+            </div>
+            <div class="stat-item reveal delay-1">
+                <span class="counter" data-target="98">0</span><span>%</span>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-item reveal delay-2">
+                <span class="counter" data-target="15">0</span><span>+</span>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item reveal delay-3">
+                <span class="counter" data-target="3000">0</span><span>+</span>
+                <p>Consultations</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="section bg-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <h4 class="section-subtitle">How It Works</h4>
+                <h2 class="section-title">Our Consultation Process</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-step reveal"><div class="icon"><i class="fas fa-phone"></i></div><h4>1. Contact Us</h4><p>Reach out via phone or form.</p></div>
+                <div class="timeline-step reveal delay-1"><div class="icon"><i class="fas fa-calendar-alt"></i></div><h4>2. Schedule</h4><p>Book a convenient time.</p></div>
+                <div class="timeline-step reveal delay-2"><div class="icon"><i class="fas fa-chess-knight"></i></div><h4>3. Strategy</h4><p>We build your legal plan.</p></div>
+                <div class="timeline-step reveal delay-3"><div class="icon"><i class="fas fa-check-double"></i></div><h4>4. Resolution</h4><p>We execute and resolve.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h4 class="section-subtitle">Client Success</h4>
+                <h2 class="section-title">Testimonials</h2>
+            </div>
+            <div class="slider-container reveal">
+                <div class="slider-track" id="testimonial-track">
+                    <div class="slide">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p>"The best legal representation I could have asked for. Highly professional and transparent."</p>
+                        <h4>- Michael R.</h4>
+                    </div>
+                    <div class="slide">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p>"They handled my corporate dispute efficiently. The dedication is unmatched."</p>
+                        <h4>- Sarah Jenkins</h4>
+                    </div>
+                    <div class="slide">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p>"A law firm that actually cares. They guided me through my divorce with immense compassion."</p>
+                        <h4>- David W.</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section bg-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <h4 class="section-subtitle">Any Questions?</h4>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="accordion-container reveal">
+                <div class="accordion-item">
+                    <div class="accordion-header">How do I schedule a consultation? <i class="fas fa-chevron-down"></i></div>
+                    <div class="accordion-content"><p>You can schedule by calling us directly, using our WhatsApp link, or filling out the contact form below.</p></div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">What documents should I bring? <i class="fas fa-chevron-down"></i></div>
+                    <div class="accordion-content"><p>Bring any contracts, police reports, financial statements, or correspondence related to your case.</p></div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Do you handle corporate legal matters? <i class="fas fa-chevron-down"></i></div>
+                    <div class="accordion-content"><p>Yes, we offer comprehensive corporate legal services including contract drafting, mergers, and dispute resolution.</p></div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">What are your consultation fees? <i class="fas fa-chevron-down"></i></div>
+                    <div class="accordion-content"><p>Our initial consultation fee is transparent and applied to your retainer if you choose to hire us. Contact us for rates.</p></div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Can consultations be conducted online? <i class="fas fa-chevron-down"></i></div>
+                    <div class="accordion-content"><p>Absolutely. We offer secure video conferencing for clients who cannot visit our physical office.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container contact-grid">
+            <div class="contact-info reveal">
+                <h4 class="section-subtitle">Get in Touch</h4>
+                <h2 class="section-title">Contact Us</h2>
+                <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><h4>Office Address</h4><p>123 Legal Avenue, Justice District, City, Country</p></div></div>
+                <div class="info-item"><i class="fas fa-phone-alt"></i><div><h4>Phone Number</h4><p>+1 (234) 567-8900</p></div></div>
+                <div class="info-item"><i class="fas fa-envelope"></i><div><h4>Email</h4><p>consult@premiumlegal.com</p></div></div>
+                <div class="info-item"><i class="fas fa-clock"></i><div><h4>Office Hours</h4><p>Mon - Fri: 9:00 AM - 6:00 PM</p></div></div>
+            </div>
+            <div class="contact-form-container reveal delay-1">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder="Full Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" required placeholder="Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder="Email Address">
+                    </div>
+                    <div class="form-group">
+                        <select id="matter" required>
+                            <option value="" disabled selected>Select Legal Matter</option>
+                            <option value="criminal">Criminal Law</option>
+                            <option value="civil">Civil Law</option>
+                            <option value="family">Family/Divorce</option>
+                            <option value="corporate">Corporate Law</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder="Describe your case..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Request Consultation</button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo text-white"><i class="fas fa-balance-scale"></i> Premium<span>Legal</span></a>
+                <p>Providing uncompromising legal representation and trusted advisory services to individuals and businesses alike.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#practice-areas">Practice Areas</a>
+                <a href="#testimonials">Testimonials</a>
+            </div>
+            <div class="footer-links">
+                <h4>Practice Areas</h4>
+                <a href="#">Criminal Law</a>
+                <a href="#">Corporate Law</a>
+                <a href="#">Family Law</a>
+                <a href="#">Civil Litigation</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+                <p><i class="fas fa-envelope"></i> info@premiumlegal.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Legal Ave, NY</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Premium Legal. All Rights Reserved. Built for professionals.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
